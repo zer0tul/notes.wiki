@@ -23,8 +23,8 @@
      $ zmlicense -i /tmp/zl.xml
 
 zl.xml:
-------------------------------------------------
-`<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml version="1.0" encoding="UTF-8"?>
 
 <ZimbraLicense verifier="ZV2">
   <item name="AccountsLimit" value="100000"/>
@@ -53,9 +53,9 @@ zl.xml:
   <item name="VoiceAccountsLimit" value="100000"/>
   <item name="ZSSAccountsLimit" value="100000"/>
   <signature value="" key="zk1"/>
-</ZimbraLicense>`
+</ZimbraLicense>
 
-----------------------------------------------------
+
 
 7. Записываем fingerprint, полученный в п.5 в сертификат активации:
 
